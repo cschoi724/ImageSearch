@@ -23,10 +23,13 @@
 		3BAF2D412EE524FF0054E6C0 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D402EE524F90054E6C0 /* SearchView.swift */; };
 		3BAF2D432EE525290054E6C0 /* ImageItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D422EE525250054E6C0 /* ImageItem.swift */; };
 		3BAF2D452EE526A10054E6C0 /* BookmarkImageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D442EE526960054E6C0 /* BookmarkImageRepository.swift */; };
-		3BAF2D472EE526E50054E6C0 /* SaveBookmarkUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D462EE526D90054E6C0 /* SaveBookmarkUseCase.swift */; };
 		3BAF2D492EE526F10054E6C0 /* LoadBookmarkUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D482EE526E80054E6C0 /* LoadBookmarkUseCase.swift */; };
 		3BAF2D4B2EE527110054E6C0 /* ImageRemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D4A2EE5270A0054E6C0 /* ImageRemoteDataSource.swift */; };
 		3BAF2D4D2EE527240054E6C0 /* BookmarkLocalDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D4C2EE527170054E6C0 /* BookmarkLocalDataSource.swift */; };
+		3BAF2D4F2EE527C90054E6C0 /* PageInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D4E2EE527C80054E6C0 /* PageInfo.swift */; };
+		3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D502EE527F80054E6C0 /* SearchImagesRequest.swift */; };
+		3BAF2D552EE52BBD0054E6C0 /* ToggleBookmarkUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D542EE52BAD0054E6C0 /* ToggleBookmarkUseCase.swift */; };
+		3BAF2D572EE52E6C0054E6C0 /* SearchImagesResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D562EE52E680054E6C0 /* SearchImagesResult.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -66,10 +69,13 @@
 		3BAF2D402EE524F90054E6C0 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
 		3BAF2D422EE525250054E6C0 /* ImageItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageItem.swift; sourceTree = "<group>"; };
 		3BAF2D442EE526960054E6C0 /* BookmarkImageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkImageRepository.swift; sourceTree = "<group>"; };
-		3BAF2D462EE526D90054E6C0 /* SaveBookmarkUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveBookmarkUseCase.swift; sourceTree = "<group>"; };
 		3BAF2D482EE526E80054E6C0 /* LoadBookmarkUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadBookmarkUseCase.swift; sourceTree = "<group>"; };
 		3BAF2D4A2EE5270A0054E6C0 /* ImageRemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageRemoteDataSource.swift; sourceTree = "<group>"; };
 		3BAF2D4C2EE527170054E6C0 /* BookmarkLocalDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkLocalDataSource.swift; sourceTree = "<group>"; };
+		3BAF2D4E2EE527C80054E6C0 /* PageInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageInfo.swift; sourceTree = "<group>"; };
+		3BAF2D502EE527F80054E6C0 /* SearchImagesRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImagesRequest.swift; sourceTree = "<group>"; };
+		3BAF2D542EE52BAD0054E6C0 /* ToggleBookmarkUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleBookmarkUseCase.swift; sourceTree = "<group>"; };
+		3BAF2D562EE52E680054E6C0 /* SearchImagesResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImagesResult.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -214,6 +220,9 @@
 			isa = PBXGroup;
 			children = (
 				3BAF2D422EE525250054E6C0 /* ImageItem.swift */,
+				3BAF2D4E2EE527C80054E6C0 /* PageInfo.swift */,
+				3BAF2D502EE527F80054E6C0 /* SearchImagesRequest.swift */,
+				3BAF2D562EE52E680054E6C0 /* SearchImagesResult.swift */,
 			);
 			path = Entities;
 			sourceTree = "<group>";
@@ -222,8 +231,8 @@
 			isa = PBXGroup;
 			children = (
 				3BAF2D3E2EE524940054E6C0 /* SearchImagesUseCase.swift */,
-				3BAF2D462EE526D90054E6C0 /* SaveBookmarkUseCase.swift */,
 				3BAF2D482EE526E80054E6C0 /* LoadBookmarkUseCase.swift */,
+				3BAF2D542EE52BAD0054E6C0 /* ToggleBookmarkUseCase.swift */,
 			);
 			path = UseCases;
 			sourceTree = "<group>";
@@ -419,16 +428,19 @@
 				3BAF2D2B2EE517900054E6C0 /* SearchViewModel.swift in Sources */,
 				3BAF2D3A2EE519BD0054E6C0 /* DefaultImageSearchRepository.swift in Sources */,
 				3BAF2D4D2EE527240054E6C0 /* BookmarkLocalDataSource.swift in Sources */,
+				3BAF2D572EE52E6C0054E6C0 /* SearchImagesResult.swift in Sources */,
 				3BAF2D182EE4362D0054E6C0 /* ContentView.swift in Sources */,
+				3BAF2D552EE52BBD0054E6C0 /* ToggleBookmarkUseCase.swift in Sources */,
 				3BAF2D352EE5197C0054E6C0 /* ImageItemDTO.swift in Sources */,
+				3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */,
 				3BAF2D3F2EE524950054E6C0 /* SearchImagesUseCase.swift in Sources */,
+				3BAF2D4F2EE527C90054E6C0 /* PageInfo.swift in Sources */,
 				3BAF2D432EE525290054E6C0 /* ImageItem.swift in Sources */,
 				3BAF2D332EE519440054E6C0 /* KakaoAPI.swift in Sources */,
 				3BAF2D192EE4362D0054E6C0 /* ImageSearchApp.swift in Sources */,
 				3BAF2D4B2EE527110054E6C0 /* ImageRemoteDataSource.swift in Sources */,
 				3BAF2D452EE526A10054E6C0 /* BookmarkImageRepository.swift in Sources */,
 				3BAF2D372EE5198C0054E6C0 /* NetworkClient.swift in Sources */,
-				3BAF2D472EE526E50054E6C0 /* SaveBookmarkUseCase.swift in Sources */,
 				3BAF2D3D2EE524810054E6C0 /* SearchImageRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
