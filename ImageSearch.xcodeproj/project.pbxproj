@@ -35,6 +35,9 @@
 		3BAF2D612EE5390B0054E6C0 /* MockBookmarkImageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D602EE539060054E6C0 /* MockBookmarkImageRepository.swift */; };
 		3BAF2D632EE539270054E6C0 /* LoadBookmarksUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D622EE539260054E6C0 /* LoadBookmarksUseCaseTests.swift */; };
 		3BAF2D652EE5393D0054E6C0 /* ToggleBookmarkUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D642EE5393A0054E6C0 /* ToggleBookmarkUseCaseTests.swift */; };
+		3BAF2D672EE53A340054E6C0 /* SearchPreviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D662EE53A1F0054E6C0 /* SearchPreviews.swift */; };
+		3BAF2D6A2EE5574D0054E6C0 /* SearchViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D692EE5574B0054E6C0 /* SearchViewModelTests.swift */; };
+		3BAF2D6C2EE5575E0054E6C0 /* MockUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D6B2EE557590054E6C0 /* MockUseCases.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -86,6 +89,9 @@
 		3BAF2D602EE539060054E6C0 /* MockBookmarkImageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockBookmarkImageRepository.swift; sourceTree = "<group>"; };
 		3BAF2D622EE539260054E6C0 /* LoadBookmarksUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadBookmarksUseCaseTests.swift; sourceTree = "<group>"; };
 		3BAF2D642EE5393A0054E6C0 /* ToggleBookmarkUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleBookmarkUseCaseTests.swift; sourceTree = "<group>"; };
+		3BAF2D662EE53A1F0054E6C0 /* SearchPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPreviews.swift; sourceTree = "<group>"; };
+		3BAF2D692EE5574B0054E6C0 /* SearchViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModelTests.swift; sourceTree = "<group>"; };
+		3BAF2D6B2EE557590054E6C0 /* MockUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockUseCases.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -150,6 +156,7 @@
 			isa = PBXGroup;
 			children = (
 				3BAF2D582EE532D10054E6C0 /* Support */,
+				3BAF2D682EE557440054E6C0 /* Feature */,
 				3BAF2D592EE532DB0054E6C0 /* Domain */,
 			);
 			path = ImageSearchTests;
@@ -222,6 +229,7 @@
 			isa = PBXGroup;
 			children = (
 				3BAF2D402EE524F90054E6C0 /* SearchView.swift */,
+				3BAF2D662EE53A1F0054E6C0 /* SearchPreviews.swift */,
 				3BAF2D2A2EE517870054E6C0 /* SearchViewModel.swift */,
 			);
 			path = Search;
@@ -304,6 +312,7 @@
 				3BAF2D5E2EE535DC0054E6C0 /* MockItem.swift */,
 				3BAF2D5C2EE533C40054E6C0 /* MockSearchImageRepository.swift */,
 				3BAF2D602EE539060054E6C0 /* MockBookmarkImageRepository.swift */,
+				3BAF2D6B2EE557590054E6C0 /* MockUseCases.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -316,6 +325,14 @@
 				3BAF2D642EE5393A0054E6C0 /* ToggleBookmarkUseCaseTests.swift */,
 			);
 			path = Domain;
+			sourceTree = "<group>";
+		};
+		3BAF2D682EE557440054E6C0 /* Feature */ = {
+			isa = PBXGroup;
+			children = (
+				3BAF2D692EE5574B0054E6C0 /* SearchViewModelTests.swift */,
+			);
+			path = Feature;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -464,6 +481,7 @@
 				3BAF2D552EE52BBD0054E6C0 /* ToggleBookmarkUseCase.swift in Sources */,
 				3BAF2D352EE5197C0054E6C0 /* ImageItemDTO.swift in Sources */,
 				3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */,
+				3BAF2D672EE53A340054E6C0 /* SearchPreviews.swift in Sources */,
 				3BAF2D3F2EE524950054E6C0 /* SearchImagesUseCase.swift in Sources */,
 				3BAF2D4F2EE527C90054E6C0 /* PageInfo.swift in Sources */,
 				3BAF2D432EE525290054E6C0 /* ImageItem.swift in Sources */,
@@ -483,8 +501,10 @@
 				3BAF2D5F2EE535E10054E6C0 /* MockItem.swift in Sources */,
 				3BAF2D612EE5390B0054E6C0 /* MockBookmarkImageRepository.swift in Sources */,
 				3BAF2D5B2EE533880054E6C0 /* SearchImagesUseCaseTests.swift in Sources */,
+				3BAF2D6C2EE5575E0054E6C0 /* MockUseCases.swift in Sources */,
 				3BAF2D632EE539270054E6C0 /* LoadBookmarksUseCaseTests.swift in Sources */,
 				3BAF2D652EE5393D0054E6C0 /* ToggleBookmarkUseCaseTests.swift in Sources */,
+				3BAF2D6A2EE5574D0054E6C0 /* SearchViewModelTests.swift in Sources */,
 				3BAF2D5D2EE533CE0054E6C0 /* MockSearchImageRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
