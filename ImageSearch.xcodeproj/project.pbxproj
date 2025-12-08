@@ -35,9 +35,14 @@
 		3BAF2D612EE5390B0054E6C0 /* MockBookmarkImageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D602EE539060054E6C0 /* MockBookmarkImageRepository.swift */; };
 		3BAF2D632EE539270054E6C0 /* LoadBookmarksUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D622EE539260054E6C0 /* LoadBookmarksUseCaseTests.swift */; };
 		3BAF2D652EE5393D0054E6C0 /* ToggleBookmarkUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D642EE5393A0054E6C0 /* ToggleBookmarkUseCaseTests.swift */; };
-		3BAF2D672EE53A340054E6C0 /* SearchPreviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D662EE53A1F0054E6C0 /* SearchPreviews.swift */; };
 		3BAF2D6A2EE5574D0054E6C0 /* SearchViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D692EE5574B0054E6C0 /* SearchViewModelTests.swift */; };
 		3BAF2D6C2EE5575E0054E6C0 /* MockUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D6B2EE557590054E6C0 /* MockUseCases.swift */; };
+		3BAF2D6E2EE55F8E0054E6C0 /* SearchHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D6D2EE55F8C0054E6C0 /* SearchHeaderView.swift */; };
+		3BAF2D722EE55FD70054E6C0 /* SearchImageListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D712EE55FD20054E6C0 /* SearchImageListView.swift */; };
+		3BAF2D762EE560090054E6C0 /* SearchImageRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D752EE560020054E6C0 /* SearchImageRowView.swift */; };
+		3BAF2D782EE65AFF0054E6C0 /* ErrorMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D772EE65AFC0054E6C0 /* ErrorMessageView.swift */; };
+		3BAF2D7C2EE660650054E6C0 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 3BAF2D7B2EE660650054E6C0 /* Kingfisher */; };
+		3BAF2D7E2EE667CB0054E6C0 /* SearchMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D7D2EE667C90054E6C0 /* SearchMock.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -89,9 +94,13 @@
 		3BAF2D602EE539060054E6C0 /* MockBookmarkImageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockBookmarkImageRepository.swift; sourceTree = "<group>"; };
 		3BAF2D622EE539260054E6C0 /* LoadBookmarksUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadBookmarksUseCaseTests.swift; sourceTree = "<group>"; };
 		3BAF2D642EE5393A0054E6C0 /* ToggleBookmarkUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleBookmarkUseCaseTests.swift; sourceTree = "<group>"; };
-		3BAF2D662EE53A1F0054E6C0 /* SearchPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPreviews.swift; sourceTree = "<group>"; };
 		3BAF2D692EE5574B0054E6C0 /* SearchViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModelTests.swift; sourceTree = "<group>"; };
 		3BAF2D6B2EE557590054E6C0 /* MockUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockUseCases.swift; sourceTree = "<group>"; };
+		3BAF2D6D2EE55F8C0054E6C0 /* SearchHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchHeaderView.swift; sourceTree = "<group>"; };
+		3BAF2D712EE55FD20054E6C0 /* SearchImageListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImageListView.swift; sourceTree = "<group>"; };
+		3BAF2D752EE560020054E6C0 /* SearchImageRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImageRowView.swift; sourceTree = "<group>"; };
+		3BAF2D772EE65AFC0054E6C0 /* ErrorMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorMessageView.swift; sourceTree = "<group>"; };
+		3BAF2D7D2EE667C90054E6C0 /* SearchMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchMock.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,6 +108,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3BAF2D7C2EE660650054E6C0 /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +135,7 @@
 				3BAF2D162EE4362D0054E6C0 /* ImageSearch */,
 				3BAF2D1B2EE436300054E6C0 /* ImageSearchTests */,
 				3BAF2D1F2EE436320054E6C0 /* ImageSearchUITests */,
+				3BAF2D7A2EE660650054E6C0 /* Frameworks */,
 				3BAF2CEA2EE4361D0054E6C0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -228,9 +239,13 @@
 		3BAF2D292EE517780054E6C0 /* Search */ = {
 			isa = PBXGroup;
 			children = (
-				3BAF2D402EE524F90054E6C0 /* SearchView.swift */,
-				3BAF2D662EE53A1F0054E6C0 /* SearchPreviews.swift */,
 				3BAF2D2A2EE517870054E6C0 /* SearchViewModel.swift */,
+				3BAF2D7D2EE667C90054E6C0 /* SearchMock.swift */,
+				3BAF2D402EE524F90054E6C0 /* SearchView.swift */,
+				3BAF2D6D2EE55F8C0054E6C0 /* SearchHeaderView.swift */,
+				3BAF2D712EE55FD20054E6C0 /* SearchImageListView.swift */,
+				3BAF2D752EE560020054E6C0 /* SearchImageRowView.swift */,
+				3BAF2D772EE65AFC0054E6C0 /* ErrorMessageView.swift */,
 			);
 			path = Search;
 			sourceTree = "<group>";
@@ -335,6 +350,13 @@
 			path = Feature;
 			sourceTree = "<group>";
 		};
+		3BAF2D7A2EE660650054E6C0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -352,6 +374,7 @@
 			);
 			name = ImageSearch;
 			packageProductDependencies = (
+				3BAF2D7B2EE660650054E6C0 /* Kingfisher */,
 			);
 			productName = ImageSearch;
 			productReference = 3BAF2CE92EE4361D0054E6C0 /* ImageSearch.app */;
@@ -429,6 +452,9 @@
 			);
 			mainGroup = 3BAF2CE02EE4361D0054E6C0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3BAF2D792EE65EE80054E6C0 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3BAF2CEA2EE4361D0054E6C0 /* Products */;
 			projectDirPath = "";
@@ -474,6 +500,7 @@
 				3BAF2D412EE524FF0054E6C0 /* SearchView.swift in Sources */,
 				3BAF2D492EE526F10054E6C0 /* LoadBookmarkUseCase.swift in Sources */,
 				3BAF2D2B2EE517900054E6C0 /* SearchViewModel.swift in Sources */,
+				3BAF2D782EE65AFF0054E6C0 /* ErrorMessageView.swift in Sources */,
 				3BAF2D3A2EE519BD0054E6C0 /* DefaultImageSearchRepository.swift in Sources */,
 				3BAF2D4D2EE527240054E6C0 /* BookmarkLocalDataSource.swift in Sources */,
 				3BAF2D572EE52E6C0054E6C0 /* SearchImagesResult.swift in Sources */,
@@ -481,13 +508,16 @@
 				3BAF2D552EE52BBD0054E6C0 /* ToggleBookmarkUseCase.swift in Sources */,
 				3BAF2D352EE5197C0054E6C0 /* ImageItemDTO.swift in Sources */,
 				3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */,
-				3BAF2D672EE53A340054E6C0 /* SearchPreviews.swift in Sources */,
+				3BAF2D722EE55FD70054E6C0 /* SearchImageListView.swift in Sources */,
 				3BAF2D3F2EE524950054E6C0 /* SearchImagesUseCase.swift in Sources */,
 				3BAF2D4F2EE527C90054E6C0 /* PageInfo.swift in Sources */,
+				3BAF2D762EE560090054E6C0 /* SearchImageRowView.swift in Sources */,
 				3BAF2D432EE525290054E6C0 /* ImageItem.swift in Sources */,
+				3BAF2D6E2EE55F8E0054E6C0 /* SearchHeaderView.swift in Sources */,
 				3BAF2D332EE519440054E6C0 /* KakaoAPI.swift in Sources */,
 				3BAF2D192EE4362D0054E6C0 /* ImageSearchApp.swift in Sources */,
 				3BAF2D4B2EE527110054E6C0 /* ImageRemoteDataSource.swift in Sources */,
+				3BAF2D7E2EE667CB0054E6C0 /* SearchMock.swift in Sources */,
 				3BAF2D452EE526A10054E6C0 /* BookmarkImageRepository.swift in Sources */,
 				3BAF2D372EE5198C0054E6C0 /* NetworkClient.swift in Sources */,
 				3BAF2D3D2EE524810054E6C0 /* SearchImageRepository.swift in Sources */,
@@ -831,6 +861,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3BAF2D792EE65EE80054E6C0 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.6.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3BAF2D7B2EE660650054E6C0 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3BAF2D792EE65EE80054E6C0 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3BAF2CE12EE4361D0054E6C0 /* Project object */;
 }

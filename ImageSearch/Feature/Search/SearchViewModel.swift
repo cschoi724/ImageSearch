@@ -287,7 +287,9 @@ extension SearchViewModel {
                 if isBookmarked {
                     state.allBookmarkItems.removeAll { $0.id == id }
                 } else {
-                    state.allBookmarkItems.append(item)
+                    var newItem = item
+                    newItem.isBookmarked = true
+                    state.allBookmarkItems.append(newItem)
                 }
 
                 if let index = state.searchItems.firstIndex(where: { $0.id == id }) {
