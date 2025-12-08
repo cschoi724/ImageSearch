@@ -29,7 +29,7 @@ public final class ConsoleNetworkLogger: NetworkLogger {
     public func didReceive(_ data: Data, response: HTTPURLResponse) {
         print("[RES]", response.statusCode, response.url?.absoluteString ?? "")
         if let s = String(data: data, encoding: .utf8) {
-          print("   body:", s.prefix(500))
+          print("   body:", s)
         }
     }
 

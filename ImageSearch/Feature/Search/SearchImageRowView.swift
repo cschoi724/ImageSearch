@@ -41,6 +41,9 @@ struct SearchImageRowView: View {
             let height = width * aspect
             
             KFImage(URL(string: item.image.imageUrl))
+                .alternativeSources(
+                    [.network(URL(string: item.image.thumbnailUrl)!)]
+                )
                 .placeholder {
                     ZStack {
                         Color(.secondarySystemBackground)
@@ -52,6 +55,7 @@ struct SearchImageRowView: View {
                 .scaledToFill()
                 .frame(width: width, height: height)
                 .clipped()
+                
         }
         .frame(
             height: thumbnailHeight(
