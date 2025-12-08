@@ -13,7 +13,6 @@ final class AppDIContainer {
     }
 }
 
-
 extension AppDIContainer {
     @MainActor
     func makeSearchViewModel() -> SearchViewModel {

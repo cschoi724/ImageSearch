@@ -54,6 +54,21 @@ enum MockItem {
             pageInfo: pageInfo
         )
     }
+    
+    static func makeItem(id: String, imageUrl: String) -> ImageItem {
+        let base = MockItem.image
+        return ImageItem(
+            id: id,
+            collection: base.collection,
+            thumbnailUrl: base.thumbnailUrl,
+            imageUrl: imageUrl,
+            width: base.width,
+            height: base.height,
+            displaySiteName: base.displaySiteName,
+            docUrl: base.docUrl,
+            datetime: base.datetime
+        )
+    }
 }
 
 enum MockJSON {

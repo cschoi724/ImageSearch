@@ -61,6 +61,10 @@
 		3BAF2DA82EE68B060054E6C0 /* SearchImageRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DA72EE68B030054E6C0 /* SearchImageRepositoryTests.swift */; };
 		3BAF2DAA2EE68B1F0054E6C0 /* MockNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DA92EE68B1B0054E6C0 /* MockNetworkClient.swift */; };
 		3BAF2DAC2EE695DC0054E6C0 /* MockSearchImageRemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DAB2EE695D80054E6C0 /* MockSearchImageRemoteDataSource.swift */; };
+		3BAF2DB02EE6AA250054E6C0 /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DAF2EE6AA240054E6C0 /* CoreDataStack.swift */; };
+		3BAF2DB22EE6AA880054E6C0 /* ImageItemEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DB12EE6AA820054E6C0 /* ImageItemEntity.swift */; };
+		3BAF2DB72EE6AC410054E6C0 /* ImageSearch.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DB52EE6AC410054E6C0 /* ImageSearch.xcdatamodeld */; };
+		3BAF2DB92EE6B0700054E6C0 /* BookmarkLocalDataSourceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DB82EE6B0690054E6C0 /* BookmarkLocalDataSourceTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -137,6 +141,10 @@
 		3BAF2DA92EE68B1B0054E6C0 /* MockNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNetworkClient.swift; sourceTree = "<group>"; };
 		3BAF2DAB2EE695D80054E6C0 /* MockSearchImageRemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockSearchImageRemoteDataSource.swift; sourceTree = "<group>"; };
 		3BAF2DAD2EE69DE20054E6C0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3BAF2DAF2EE6AA240054E6C0 /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		3BAF2DB12EE6AA820054E6C0 /* ImageItemEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageItemEntity.swift; sourceTree = "<group>"; };
+		3BAF2DB62EE6AC410054E6C0 /* ImageSearch.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ImageSearch.xcdatamodel; sourceTree = "<group>"; };
+		3BAF2DB82EE6B0690054E6C0 /* BookmarkLocalDataSourceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkLocalDataSourceTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -253,6 +261,7 @@
 			children = (
 				3BAF2D3B2EE5245C0054E6C0 /* DataSources */,
 				3BAF2D382EE519990054E6C0 /* Repositories */,
+				3BAF2DAE2EE6AA0E0054E6C0 /* Persistence */,
 				3BAF2D312EE519250054E6C0 /* Network */,
 				3BAF2D302EE519190054E6C0 /* DTO */,
 				3BAF2D2F2EE5190F0054E6C0 /* API */,
@@ -416,8 +425,19 @@
 				3BAF2D9B2EE67DC20054E6C0 /* AlamofireNetworkClientTests.swift */,
 				3BAF2DA52EE68AF70054E6C0 /* SearchImageRemoteDataSourceTests.swift */,
 				3BAF2DA72EE68B030054E6C0 /* SearchImageRepositoryTests.swift */,
+				3BAF2DB82EE6B0690054E6C0 /* BookmarkLocalDataSourceTests.swift */,
 			);
 			path = Data;
+			sourceTree = "<group>";
+		};
+		3BAF2DAE2EE6AA0E0054E6C0 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				3BAF2DAF2EE6AA240054E6C0 /* CoreDataStack.swift */,
+				3BAF2DB12EE6AA820054E6C0 /* ImageItemEntity.swift */,
+				3BAF2DB52EE6AC410054E6C0 /* ImageSearch.xcdatamodeld */,
+			);
+			path = Persistence;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -562,8 +582,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3BAF2DB02EE6AA250054E6C0 /* CoreDataStack.swift in Sources */,
 				3BAF2D412EE524FF0054E6C0 /* SearchView.swift in Sources */,
 				3BAF2D862EE66D770054E6C0 /* NetworkError.swift in Sources */,
+				3BAF2DB22EE6AA880054E6C0 /* ImageItemEntity.swift in Sources */,
 				3BAF2D492EE526F10054E6C0 /* LoadBookmarkUseCase.swift in Sources */,
 				3BAF2D2B2EE517900054E6C0 /* SearchViewModel.swift in Sources */,
 				3BAF2D782EE65AFF0054E6C0 /* ErrorMessageView.swift in Sources */,
@@ -572,6 +594,7 @@
 				3BAF2D572EE52E6C0054E6C0 /* SearchImagesResult.swift in Sources */,
 				3BAF2D182EE4362D0054E6C0 /* ContentView.swift in Sources */,
 				3BAF2D822EE66B0F0054E6C0 /* BookmarkListView.swift in Sources */,
+				3BAF2DB72EE6AC410054E6C0 /* ImageSearch.xcdatamodeld in Sources */,
 				3BAF2D552EE52BBD0054E6C0 /* ToggleBookmarkUseCase.swift in Sources */,
 				3BAF2D352EE5197C0054E6C0 /* ImageItemDTO.swift in Sources */,
 				3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */,
@@ -615,6 +638,7 @@
 				3BAF2D8D2EE670220054E6C0 /* NetworkClientTests.swift in Sources */,
 				3BAF2D652EE5393D0054E6C0 /* ToggleBookmarkUseCaseTests.swift in Sources */,
 				3BAF2D9C2EE67DC80054E6C0 /* AlamofireNetworkClientTests.swift in Sources */,
+				3BAF2DB92EE6B0700054E6C0 /* BookmarkLocalDataSourceTests.swift in Sources */,
 				3BAF2D8B2EE66EBA0054E6C0 /* MockNetwork.swift in Sources */,
 				3BAF2D6A2EE5574D0054E6C0 /* SearchViewModelTests.swift in Sources */,
 				3BAF2D5D2EE533CE0054E6C0 /* MockSearchImageRepository.swift in Sources */,
@@ -977,6 +1001,19 @@
 			productName = Alamofire;
 		};
 /* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		3BAF2DB52EE6AC410054E6C0 /* ImageSearch.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				3BAF2DB62EE6AC410054E6C0 /* ImageSearch.xcdatamodel */,
+			);
+			currentVersion = 3BAF2DB62EE6AC410054E6C0 /* ImageSearch.xcdatamodel */;
+			path = ImageSearch.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 3BAF2CE12EE4361D0054E6C0 /* Project object */;
 }
