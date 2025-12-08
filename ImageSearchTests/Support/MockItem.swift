@@ -64,4 +64,81 @@ enum MockJSON {
     """.data(using: .utf8)!
     
     static let empty: Data = "{}".data(using: .utf8)!
+    
+    static let kakaoSearchSingle: Data = """
+    {
+        "meta": {
+            "is_end": false,
+            "pageable_count": 10,
+            "total_count": 100
+        },
+        "documents": [
+            {
+                "collection": "news",
+                "datetime": "2015-10-30T18:26:02.000+09:00",
+                "display_sitename": "SBS연예뉴스",
+                "doc_url": "http://v.media.daum.net/v/20151030182602444",
+                "height": 700,
+                "image_url": "http://t1.daumcdn.net/news/201510/30/SBSfunE/20151030145803324sgul.jpg",
+                "thumbnail_url": "https://search1.kakaocdn.net/argon/130x130_85_c/DDSVSo8YGpc",
+                "width": 550
+            }
+        ]
+    }
+    """.data(using: .utf8)!
+
+    static func kakaoError(type: String = "AccessDeniedError", message: String = "wrong appKey format") -> Data {
+        """
+        {
+            "errorType": "\(type)",
+            "message": "\(message)"
+        }
+        """.data(using: .utf8)!
+    }
+
+    static let invalid: Data = """
+    {
+        "unexpected_field": 123
+    }
+    """.data(using: .utf8)!
+}
+
+enum MockDTO {
+    static var imageItem: ImageItemDTO {
+        ImageItemDTO(
+            collection: "news",
+            thumbnailURL: "https://example.com/thumb.jpg",
+            imageURL: "https://example.com/image.jpg",
+            width: 550,
+            height: 700,
+            displaySiteName: "SBS연예뉴스",
+            docURL: "https://example.com/doc",
+            datetime: "2020-01-01T00:00:00.000+09:00"
+        )
+    }
+    
+    static var searchMeta: MetaDTO {
+        MetaDTO(
+            totalCount: 100,
+            pageableCount: 10,
+            isEnd: false
+        )
+    }
+
+    static var searchResponseSingle: SearchResponseDTO<ImageItemDTO> {
+        SearchResponseDTO(
+            documents: [imageItem],
+            meta: searchMeta
+        )
+    }
+    
+    static var searchResponseMultiple: SearchResponseDTO<ImageItemDTO> {
+        SearchResponseDTO(
+            documents: [
+                imageItem,
+                imageItem
+            ],
+            meta: searchMeta
+        )
+    }
 }

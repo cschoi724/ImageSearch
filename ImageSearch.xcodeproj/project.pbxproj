@@ -16,14 +16,12 @@
 		3BAF2D332EE519440054E6C0 /* KakaoAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D322EE519400054E6C0 /* KakaoAPI.swift */; };
 		3BAF2D352EE5197C0054E6C0 /* ImageItemDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D342EE519480054E6C0 /* ImageItemDTO.swift */; };
 		3BAF2D372EE5198C0054E6C0 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D362EE519870054E6C0 /* NetworkClient.swift */; };
-		3BAF2D3A2EE519BD0054E6C0 /* DefaultImageSearchRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D392EE519A60054E6C0 /* DefaultImageSearchRepository.swift */; };
 		3BAF2D3D2EE524810054E6C0 /* SearchImageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D3C2EE524720054E6C0 /* SearchImageRepository.swift */; };
 		3BAF2D3F2EE524950054E6C0 /* SearchImagesUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D3E2EE524940054E6C0 /* SearchImagesUseCase.swift */; };
 		3BAF2D412EE524FF0054E6C0 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D402EE524F90054E6C0 /* SearchView.swift */; };
 		3BAF2D432EE525290054E6C0 /* ImageItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D422EE525250054E6C0 /* ImageItem.swift */; };
 		3BAF2D452EE526A10054E6C0 /* BookmarkImageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D442EE526960054E6C0 /* BookmarkImageRepository.swift */; };
 		3BAF2D492EE526F10054E6C0 /* LoadBookmarkUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D482EE526E80054E6C0 /* LoadBookmarkUseCase.swift */; };
-		3BAF2D4B2EE527110054E6C0 /* ImageRemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D4A2EE5270A0054E6C0 /* ImageRemoteDataSource.swift */; };
 		3BAF2D4D2EE527240054E6C0 /* BookmarkLocalDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D4C2EE527170054E6C0 /* BookmarkLocalDataSource.swift */; };
 		3BAF2D4F2EE527C90054E6C0 /* PageInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D4E2EE527C80054E6C0 /* PageInfo.swift */; };
 		3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D502EE527F80054E6C0 /* SearchImagesRequest.swift */; };
@@ -56,6 +54,13 @@
 		3BAF2D962EE677DC0054E6C0 /* KakaoAPIKeyAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D952EE677D90054E6C0 /* KakaoAPIKeyAdapter.swift */; };
 		3BAF2D9A2EE67BC10054E6C0 /* AlamofireNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D992EE67BBF0054E6C0 /* AlamofireNetworkClient.swift */; };
 		3BAF2D9C2EE67DC80054E6C0 /* AlamofireNetworkClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D9B2EE67DC20054E6C0 /* AlamofireNetworkClientTests.swift */; };
+		3BAF2DA02EE6839D0054E6C0 /* SearchImageRemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D9F2EE6838B0054E6C0 /* SearchImageRemoteDataSource.swift */; };
+		3BAF2DA22EE685AC0054E6C0 /* KakaoAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DA12EE685AB0054E6C0 /* KakaoAPIError.swift */; };
+		3BAF2DA42EE689850054E6C0 /* DefaultSearchImageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DA32EE689810054E6C0 /* DefaultSearchImageRepository.swift */; };
+		3BAF2DA62EE68AFA0054E6C0 /* SearchImageRemoteDataSourceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DA52EE68AF70054E6C0 /* SearchImageRemoteDataSourceTests.swift */; };
+		3BAF2DA82EE68B060054E6C0 /* SearchImageRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DA72EE68B030054E6C0 /* SearchImageRepositoryTests.swift */; };
+		3BAF2DAA2EE68B1F0054E6C0 /* MockNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DA92EE68B1B0054E6C0 /* MockNetworkClient.swift */; };
+		3BAF2DAC2EE695DC0054E6C0 /* MockSearchImageRemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2DAB2EE695D80054E6C0 /* MockSearchImageRemoteDataSource.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -88,14 +93,12 @@
 		3BAF2D322EE519400054E6C0 /* KakaoAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoAPI.swift; sourceTree = "<group>"; };
 		3BAF2D342EE519480054E6C0 /* ImageItemDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageItemDTO.swift; sourceTree = "<group>"; };
 		3BAF2D362EE519870054E6C0 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
-		3BAF2D392EE519A60054E6C0 /* DefaultImageSearchRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultImageSearchRepository.swift; sourceTree = "<group>"; };
 		3BAF2D3C2EE524720054E6C0 /* SearchImageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImageRepository.swift; sourceTree = "<group>"; };
 		3BAF2D3E2EE524940054E6C0 /* SearchImagesUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImagesUseCase.swift; sourceTree = "<group>"; };
 		3BAF2D402EE524F90054E6C0 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
 		3BAF2D422EE525250054E6C0 /* ImageItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageItem.swift; sourceTree = "<group>"; };
 		3BAF2D442EE526960054E6C0 /* BookmarkImageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkImageRepository.swift; sourceTree = "<group>"; };
 		3BAF2D482EE526E80054E6C0 /* LoadBookmarkUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadBookmarkUseCase.swift; sourceTree = "<group>"; };
-		3BAF2D4A2EE5270A0054E6C0 /* ImageRemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageRemoteDataSource.swift; sourceTree = "<group>"; };
 		3BAF2D4C2EE527170054E6C0 /* BookmarkLocalDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkLocalDataSource.swift; sourceTree = "<group>"; };
 		3BAF2D4E2EE527C80054E6C0 /* PageInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageInfo.swift; sourceTree = "<group>"; };
 		3BAF2D502EE527F80054E6C0 /* SearchImagesRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImagesRequest.swift; sourceTree = "<group>"; };
@@ -126,6 +129,13 @@
 		3BAF2D952EE677D90054E6C0 /* KakaoAPIKeyAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoAPIKeyAdapter.swift; sourceTree = "<group>"; };
 		3BAF2D992EE67BBF0054E6C0 /* AlamofireNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkClient.swift; sourceTree = "<group>"; };
 		3BAF2D9B2EE67DC20054E6C0 /* AlamofireNetworkClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkClientTests.swift; sourceTree = "<group>"; };
+		3BAF2D9F2EE6838B0054E6C0 /* SearchImageRemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImageRemoteDataSource.swift; sourceTree = "<group>"; };
+		3BAF2DA12EE685AB0054E6C0 /* KakaoAPIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoAPIError.swift; sourceTree = "<group>"; };
+		3BAF2DA32EE689810054E6C0 /* DefaultSearchImageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultSearchImageRepository.swift; sourceTree = "<group>"; };
+		3BAF2DA52EE68AF70054E6C0 /* SearchImageRemoteDataSourceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImageRemoteDataSourceTests.swift; sourceTree = "<group>"; };
+		3BAF2DA72EE68B030054E6C0 /* SearchImageRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImageRepositoryTests.swift; sourceTree = "<group>"; };
+		3BAF2DA92EE68B1B0054E6C0 /* MockNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNetworkClient.swift; sourceTree = "<group>"; };
+		3BAF2DAB2EE695D80054E6C0 /* MockSearchImageRemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockSearchImageRemoteDataSource.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -314,6 +324,7 @@
 			children = (
 				3BAF2D952EE677D90054E6C0 /* KakaoAPIKeyAdapter.swift */,
 				3BAF2D322EE519400054E6C0 /* KakaoAPI.swift */,
+				3BAF2DA12EE685AB0054E6C0 /* KakaoAPIError.swift */,
 			);
 			path = API;
 			sourceTree = "<group>";
@@ -343,7 +354,7 @@
 		3BAF2D382EE519990054E6C0 /* Repositories */ = {
 			isa = PBXGroup;
 			children = (
-				3BAF2D392EE519A60054E6C0 /* DefaultImageSearchRepository.swift */,
+				3BAF2DA32EE689810054E6C0 /* DefaultSearchImageRepository.swift */,
 			);
 			path = Repositories;
 			sourceTree = "<group>";
@@ -351,7 +362,7 @@
 		3BAF2D3B2EE5245C0054E6C0 /* DataSources */ = {
 			isa = PBXGroup;
 			children = (
-				3BAF2D4A2EE5270A0054E6C0 /* ImageRemoteDataSource.swift */,
+				3BAF2D9F2EE6838B0054E6C0 /* SearchImageRemoteDataSource.swift */,
 				3BAF2D4C2EE527170054E6C0 /* BookmarkLocalDataSource.swift */,
 			);
 			path = DataSources;
@@ -365,6 +376,8 @@
 				3BAF2D602EE539060054E6C0 /* MockBookmarkImageRepository.swift */,
 				3BAF2D6B2EE557590054E6C0 /* MockUseCases.swift */,
 				3BAF2D8A2EE66EB40054E6C0 /* MockNetwork.swift */,
+				3BAF2DA92EE68B1B0054E6C0 /* MockNetworkClient.swift */,
+				3BAF2DAB2EE695D80054E6C0 /* MockSearchImageRemoteDataSource.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -399,6 +412,8 @@
 			children = (
 				3BAF2D8C2EE6701D0054E6C0 /* NetworkClientTests.swift */,
 				3BAF2D9B2EE67DC20054E6C0 /* AlamofireNetworkClientTests.swift */,
+				3BAF2DA52EE68AF70054E6C0 /* SearchImageRemoteDataSourceTests.swift */,
+				3BAF2DA72EE68B030054E6C0 /* SearchImageRepositoryTests.swift */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -550,7 +565,6 @@
 				3BAF2D492EE526F10054E6C0 /* LoadBookmarkUseCase.swift in Sources */,
 				3BAF2D2B2EE517900054E6C0 /* SearchViewModel.swift in Sources */,
 				3BAF2D782EE65AFF0054E6C0 /* ErrorMessageView.swift in Sources */,
-				3BAF2D3A2EE519BD0054E6C0 /* DefaultImageSearchRepository.swift in Sources */,
 				3BAF2D4D2EE527240054E6C0 /* BookmarkLocalDataSource.swift in Sources */,
 				3BAF2D882EE66DB00054E6C0 /* NetworkLogger.swift in Sources */,
 				3BAF2D572EE52E6C0054E6C0 /* SearchImagesResult.swift in Sources */,
@@ -559,6 +573,7 @@
 				3BAF2D552EE52BBD0054E6C0 /* ToggleBookmarkUseCase.swift in Sources */,
 				3BAF2D352EE5197C0054E6C0 /* ImageItemDTO.swift in Sources */,
 				3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */,
+				3BAF2DA02EE6839D0054E6C0 /* SearchImageRemoteDataSource.swift in Sources */,
 				3BAF2D722EE55FD70054E6C0 /* SearchImageListView.swift in Sources */,
 				3BAF2D3F2EE524950054E6C0 /* SearchImagesUseCase.swift in Sources */,
 				3BAF2D8F2EE672E20054E6C0 /* MetaDTO.swift in Sources */,
@@ -568,12 +583,13 @@
 				3BAF2D6E2EE55F8E0054E6C0 /* SearchHeaderView.swift in Sources */,
 				3BAF2D332EE519440054E6C0 /* KakaoAPI.swift in Sources */,
 				3BAF2D192EE4362D0054E6C0 /* ImageSearchApp.swift in Sources */,
-				3BAF2D4B2EE527110054E6C0 /* ImageRemoteDataSource.swift in Sources */,
+				3BAF2DA42EE689850054E6C0 /* DefaultSearchImageRepository.swift in Sources */,
 				3BAF2D7E2EE667CB0054E6C0 /* SearchMock.swift in Sources */,
 				3BAF2D452EE526A10054E6C0 /* BookmarkImageRepository.swift in Sources */,
 				3BAF2D802EE668F00054E6C0 /* AppDIContainer.swift in Sources */,
 				3BAF2D372EE5198C0054E6C0 /* NetworkClient.swift in Sources */,
 				3BAF2D912EE673450054E6C0 /* SearchResponseDTO.swift in Sources */,
+				3BAF2DA22EE685AC0054E6C0 /* KakaoAPIError.swift in Sources */,
 				3BAF2D9A2EE67BC10054E6C0 /* AlamofireNetworkClient.swift in Sources */,
 				3BAF2D842EE66D620054E6C0 /* APIRequest.swift in Sources */,
 				3BAF2D962EE677DC0054E6C0 /* KakaoAPIKeyAdapter.swift in Sources */,
@@ -585,9 +601,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3BAF2DA82EE68B060054E6C0 /* SearchImageRepositoryTests.swift in Sources */,
+				3BAF2DA62EE68AFA0054E6C0 /* SearchImageRemoteDataSourceTests.swift in Sources */,
 				3BAF2D5F2EE535E10054E6C0 /* MockItem.swift in Sources */,
+				3BAF2DAC2EE695DC0054E6C0 /* MockSearchImageRemoteDataSource.swift in Sources */,
 				3BAF2D612EE5390B0054E6C0 /* MockBookmarkImageRepository.swift in Sources */,
 				3BAF2D5B2EE533880054E6C0 /* SearchImagesUseCaseTests.swift in Sources */,
+				3BAF2DAA2EE68B1F0054E6C0 /* MockNetworkClient.swift in Sources */,
 				3BAF2D6C2EE5575E0054E6C0 /* MockUseCases.swift in Sources */,
 				3BAF2D632EE539270054E6C0 /* LoadBookmarksUseCaseTests.swift in Sources */,
 				3BAF2D8D2EE670220054E6C0 /* NetworkClientTests.swift in Sources */,
