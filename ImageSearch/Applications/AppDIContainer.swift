@@ -18,9 +18,22 @@ extension AppDIContainer {
     @MainActor
     func makeSearchViewModel() -> SearchViewModel {
         
+        let adapter: KakaoAPIKeyAdapter = KakaoAPIKeyAdapter(apiKey: "134b0f7735b0f676e80feccae1cceade")
+        let networkClient: NetworkClient = AlamofireNetworkClient(adapter: adapter)
+        let searchImageRemoteDataSource: SearchImageRemoteDataSource = DefaultSearchImageRemoteDataSource(
+            client: networkClient
+        )
+        let searchImageRepository: SearchImageRepository = DefaultSearchImageRepository(
+            remote: searchImageRemoteDataSource
+        )
+        
+        let searchImageUseCase: SearchImagesUseCase = DefaultSearchImagesUseCase(
+            repository: searchImageRepository
+        )
+        
         let viewModel = SearchViewModel(
             environment: .init(
-                searchImagesUseCase: PreviewSearchImagesUseCase(),
+                searchImagesUseCase: searchImageUseCase,
                 loadBookmarksUseCase: PreviewLoadBookmarksUseCase(),
                 toggleBookmarkUseCase: PreviewToggleBookmarkUseCase()
             )
