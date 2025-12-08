@@ -44,6 +44,7 @@
 		3BAF2D7C2EE660650054E6C0 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 3BAF2D7B2EE660650054E6C0 /* Kingfisher */; };
 		3BAF2D7E2EE667CB0054E6C0 /* SearchMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D7D2EE667C90054E6C0 /* SearchMock.swift */; };
 		3BAF2D802EE668F00054E6C0 /* AppDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D7F2EE668F00054E6C0 /* AppDIContainer.swift */; };
+		3BAF2D822EE66B0F0054E6C0 /* BookmarkListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D812EE66B020054E6C0 /* BookmarkListView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -103,6 +104,7 @@
 		3BAF2D772EE65AFC0054E6C0 /* ErrorMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorMessageView.swift; sourceTree = "<group>"; };
 		3BAF2D7D2EE667C90054E6C0 /* SearchMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchMock.swift; sourceTree = "<group>"; };
 		3BAF2D7F2EE668F00054E6C0 /* AppDIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDIContainer.swift; sourceTree = "<group>"; };
+		3BAF2D812EE66B020054E6C0 /* BookmarkListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -247,6 +249,7 @@
 				3BAF2D402EE524F90054E6C0 /* SearchView.swift */,
 				3BAF2D6D2EE55F8C0054E6C0 /* SearchHeaderView.swift */,
 				3BAF2D712EE55FD20054E6C0 /* SearchImageListView.swift */,
+				3BAF2D812EE66B020054E6C0 /* BookmarkListView.swift */,
 				3BAF2D752EE560020054E6C0 /* SearchImageRowView.swift */,
 				3BAF2D772EE65AFC0054E6C0 /* ErrorMessageView.swift */,
 			);
@@ -508,6 +511,7 @@
 				3BAF2D4D2EE527240054E6C0 /* BookmarkLocalDataSource.swift in Sources */,
 				3BAF2D572EE52E6C0054E6C0 /* SearchImagesResult.swift in Sources */,
 				3BAF2D182EE4362D0054E6C0 /* ContentView.swift in Sources */,
+				3BAF2D822EE66B0F0054E6C0 /* BookmarkListView.swift in Sources */,
 				3BAF2D552EE52BBD0054E6C0 /* ToggleBookmarkUseCase.swift in Sources */,
 				3BAF2D352EE5197C0054E6C0 /* ImageItemDTO.swift in Sources */,
 				3BAF2D512EE527F90054E6C0 /* SearchImagesRequest.swift in Sources */,

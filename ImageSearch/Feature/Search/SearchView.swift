@@ -51,8 +51,8 @@ struct SearchView: View {
     private var content: some View {
         ZStack {
             SearchImageListView(
-                items: itemsForSelectedTab,
-                isLoading: viewModel.state.isLoading,
+                items: viewModel.state.searchItems,
+                isLoading: viewModel.state.isLoading && selectedTab == .search,
                 onItemBookmarkTap: { item in
                     viewModel.send(.toggleBookmark(item))
                 },
@@ -62,19 +62,21 @@ struct SearchView: View {
                     }
                 }
             )
-            
+            .opacity(selectedTab == .search ? 1 : 0)
+            .allowsHitTesting(selectedTab == .search)
+
+            BookmarkListView(
+                items: viewModel.state.bookmarkItems,
+                onItemBookmarkTap: { item in
+                    viewModel.send(.toggleBookmark(item))
+                }
+            )
+            .opacity(selectedTab == .bookmark ? 1 : 0)
+            .allowsHitTesting(selectedTab == .bookmark)
+
             if let message = viewModel.state.errorMessage {
                 ErrorMessageView(message: message)
             }
-        }
-    }
-    
-    private var itemsForSelectedTab: [SearchViewModel.SearchImageItem] {
-        switch selectedTab {
-        case .search:
-            return viewModel.state.searchItems
-        case .bookmark:
-            return viewModel.state.bookmarkItems
         }
     }
 }

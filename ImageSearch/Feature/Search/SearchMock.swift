@@ -79,6 +79,12 @@ enum SearchMock {
         SearchViewModel.SearchImageItem(image: image3, isBookmarked: false)
     ]
     
+    static let bookmarkItems: [SearchViewModel.SearchImageItem] = [
+        SearchViewModel.SearchImageItem(image: image1, isBookmarked: true),
+        SearchViewModel.SearchImageItem(image: image2, isBookmarked: true),
+        SearchViewModel.SearchImageItem(image: image3, isBookmarked: true)
+    ]
+    
     static func environment() -> SearchViewModel.Environment {
         SearchViewModel.Environment(
             searchImagesUseCase: PreviewSearchImagesUseCase(),
