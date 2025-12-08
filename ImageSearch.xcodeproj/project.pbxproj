@@ -48,6 +48,8 @@
 		3BAF2D842EE66D620054E6C0 /* APIRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D832EE66D610054E6C0 /* APIRequest.swift */; };
 		3BAF2D862EE66D770054E6C0 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D852EE66D720054E6C0 /* NetworkError.swift */; };
 		3BAF2D882EE66DB00054E6C0 /* NetworkLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D872EE66DAF0054E6C0 /* NetworkLogger.swift */; };
+		3BAF2D8B2EE66EBA0054E6C0 /* MockNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D8A2EE66EB40054E6C0 /* MockNetwork.swift */; };
+		3BAF2D8D2EE670220054E6C0 /* NetworkClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D8C2EE6701D0054E6C0 /* NetworkClientTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -111,6 +113,8 @@
 		3BAF2D832EE66D610054E6C0 /* APIRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIRequest.swift; sourceTree = "<group>"; };
 		3BAF2D852EE66D720054E6C0 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
 		3BAF2D872EE66DAF0054E6C0 /* NetworkLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkLogger.swift; sourceTree = "<group>"; };
+		3BAF2D8A2EE66EB40054E6C0 /* MockNetwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNetwork.swift; sourceTree = "<group>"; };
+		3BAF2D8C2EE6701D0054E6C0 /* NetworkClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClientTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -177,6 +181,7 @@
 			isa = PBXGroup;
 			children = (
 				3BAF2D582EE532D10054E6C0 /* Support */,
+				3BAF2D892EE66E890054E6C0 /* Data */,
 				3BAF2D682EE557440054E6C0 /* Feature */,
 				3BAF2D592EE532DB0054E6C0 /* Domain */,
 			);
@@ -343,6 +348,7 @@
 				3BAF2D5C2EE533C40054E6C0 /* MockSearchImageRepository.swift */,
 				3BAF2D602EE539060054E6C0 /* MockBookmarkImageRepository.swift */,
 				3BAF2D6B2EE557590054E6C0 /* MockUseCases.swift */,
+				3BAF2D8A2EE66EB40054E6C0 /* MockNetwork.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -370,6 +376,14 @@
 			children = (
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3BAF2D892EE66E890054E6C0 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				3BAF2D8C2EE6701D0054E6C0 /* NetworkClientTests.swift */,
+			);
+			path = Data;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -553,7 +567,9 @@
 				3BAF2D5B2EE533880054E6C0 /* SearchImagesUseCaseTests.swift in Sources */,
 				3BAF2D6C2EE5575E0054E6C0 /* MockUseCases.swift in Sources */,
 				3BAF2D632EE539270054E6C0 /* LoadBookmarksUseCaseTests.swift in Sources */,
+				3BAF2D8D2EE670220054E6C0 /* NetworkClientTests.swift in Sources */,
 				3BAF2D652EE5393D0054E6C0 /* ToggleBookmarkUseCaseTests.swift in Sources */,
+				3BAF2D8B2EE66EBA0054E6C0 /* MockNetwork.swift in Sources */,
 				3BAF2D6A2EE5574D0054E6C0 /* SearchViewModelTests.swift in Sources */,
 				3BAF2D5D2EE533CE0054E6C0 /* MockSearchImageRepository.swift in Sources */,
 			);

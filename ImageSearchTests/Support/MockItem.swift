@@ -55,3 +55,13 @@ enum MockItem {
         )
     }
 }
+
+enum MockJSON {
+    static let hello: Data = """
+    {
+        "value": "hello"
+    }
+    """.data(using: .utf8)!
+    
+    static let empty: Data = "{}".data(using: .utf8)!
+}
