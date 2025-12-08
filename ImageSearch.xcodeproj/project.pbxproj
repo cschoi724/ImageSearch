@@ -43,6 +43,7 @@
 		3BAF2D782EE65AFF0054E6C0 /* ErrorMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D772EE65AFC0054E6C0 /* ErrorMessageView.swift */; };
 		3BAF2D7C2EE660650054E6C0 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 3BAF2D7B2EE660650054E6C0 /* Kingfisher */; };
 		3BAF2D7E2EE667CB0054E6C0 /* SearchMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D7D2EE667C90054E6C0 /* SearchMock.swift */; };
+		3BAF2D802EE668F00054E6C0 /* AppDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D7F2EE668F00054E6C0 /* AppDIContainer.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -101,6 +102,7 @@
 		3BAF2D752EE560020054E6C0 /* SearchImageRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchImageRowView.swift; sourceTree = "<group>"; };
 		3BAF2D772EE65AFC0054E6C0 /* ErrorMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorMessageView.swift; sourceTree = "<group>"; };
 		3BAF2D7D2EE667C90054E6C0 /* SearchMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchMock.swift; sourceTree = "<group>"; };
+		3BAF2D7F2EE668F00054E6C0 /* AppDIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDIContainer.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -186,6 +188,7 @@
 			isa = PBXGroup;
 			children = (
 				3BAF2D152EE4362D0054E6C0 /* ImageSearchApp.swift */,
+				3BAF2D7F2EE668F00054E6C0 /* AppDIContainer.swift */,
 			);
 			path = Applications;
 			sourceTree = "<group>";
@@ -519,6 +522,7 @@
 				3BAF2D4B2EE527110054E6C0 /* ImageRemoteDataSource.swift in Sources */,
 				3BAF2D7E2EE667CB0054E6C0 /* SearchMock.swift in Sources */,
 				3BAF2D452EE526A10054E6C0 /* BookmarkImageRepository.swift in Sources */,
+				3BAF2D802EE668F00054E6C0 /* AppDIContainer.swift in Sources */,
 				3BAF2D372EE5198C0054E6C0 /* NetworkClient.swift in Sources */,
 				3BAF2D3D2EE524810054E6C0 /* SearchImageRepository.swift in Sources */,
 			);

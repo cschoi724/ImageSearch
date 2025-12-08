@@ -9,9 +9,14 @@ import SwiftUI
 
 @main
 struct ImageSearchApp: App {
+    
+    private let container = AppDIContainer()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SearchView(
+                viewModel: container.makeSearchViewModel()
+            )
         }
     }
 }
