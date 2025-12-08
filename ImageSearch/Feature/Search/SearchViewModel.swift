@@ -213,7 +213,10 @@ extension SearchViewModel {
         state.bookmarkItems = state.allBookmarkItems.filter { item in
             let candidates: [String] = [
                 item.image.displaySiteName ?? "",
-                item.image.collection
+                item.image.collection,
+                item.image.docUrl ?? "",
+                item.image.imageUrl,
+                item.image.thumbnailUrl
             ]
 
             return candidates
