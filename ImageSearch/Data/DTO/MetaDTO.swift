@@ -18,3 +18,13 @@ public struct MetaDTO: Decodable {
         case isEnd = "is_end"
     }
 }
+
+public extension MetaDTO {
+    func toDomain() -> PageInfo {
+        PageInfo(
+            isEnd: isEnd,
+            pageableCount: pageableCount,
+            totalCount: totalCount
+        )
+    }
+}

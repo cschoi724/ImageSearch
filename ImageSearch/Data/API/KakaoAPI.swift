@@ -12,6 +12,12 @@ public enum KakaoAPI {
     case searchImage(query: String, page: Int, size: Int, sort: String)
 }
 
+public extension KakaoAPI {
+    static func searchImage(_ request: SearchImagesRequest) -> Self {
+        .searchImage(query: request.query, page: request.page, size: request.size, sort: request.sort)
+    }
+}
+
 extension KakaoAPI: APIRequest {
 
     public var baseURL: URL {
