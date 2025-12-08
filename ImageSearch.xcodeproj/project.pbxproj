@@ -52,6 +52,10 @@
 		3BAF2D8D2EE670220054E6C0 /* NetworkClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D8C2EE6701D0054E6C0 /* NetworkClientTests.swift */; };
 		3BAF2D8F2EE672E20054E6C0 /* MetaDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D8E2EE672DF0054E6C0 /* MetaDTO.swift */; };
 		3BAF2D912EE673450054E6C0 /* SearchResponseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D902EE673420054E6C0 /* SearchResponseDTO.swift */; };
+		3BAF2D942EE675EC0054E6C0 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 3BAF2D932EE675EB0054E6C0 /* Alamofire */; };
+		3BAF2D962EE677DC0054E6C0 /* KakaoAPIKeyAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D952EE677D90054E6C0 /* KakaoAPIKeyAdapter.swift */; };
+		3BAF2D9A2EE67BC10054E6C0 /* AlamofireNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D992EE67BBF0054E6C0 /* AlamofireNetworkClient.swift */; };
+		3BAF2D9C2EE67DC80054E6C0 /* AlamofireNetworkClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAF2D9B2EE67DC20054E6C0 /* AlamofireNetworkClientTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -119,6 +123,9 @@
 		3BAF2D8C2EE6701D0054E6C0 /* NetworkClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClientTests.swift; sourceTree = "<group>"; };
 		3BAF2D8E2EE672DF0054E6C0 /* MetaDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetaDTO.swift; sourceTree = "<group>"; };
 		3BAF2D902EE673420054E6C0 /* SearchResponseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchResponseDTO.swift; sourceTree = "<group>"; };
+		3BAF2D952EE677D90054E6C0 /* KakaoAPIKeyAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoAPIKeyAdapter.swift; sourceTree = "<group>"; };
+		3BAF2D992EE67BBF0054E6C0 /* AlamofireNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkClient.swift; sourceTree = "<group>"; };
+		3BAF2D9B2EE67DC20054E6C0 /* AlamofireNetworkClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkClientTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -127,6 +134,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				3BAF2D7C2EE660650054E6C0 /* Kingfisher in Frameworks */,
+				3BAF2D942EE675EC0054E6C0 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -304,6 +312,7 @@
 		3BAF2D2F2EE5190F0054E6C0 /* API */ = {
 			isa = PBXGroup;
 			children = (
+				3BAF2D952EE677D90054E6C0 /* KakaoAPIKeyAdapter.swift */,
 				3BAF2D322EE519400054E6C0 /* KakaoAPI.swift */,
 			);
 			path = API;
@@ -324,6 +333,7 @@
 			children = (
 				3BAF2D832EE66D610054E6C0 /* APIRequest.swift */,
 				3BAF2D362EE519870054E6C0 /* NetworkClient.swift */,
+				3BAF2D992EE67BBF0054E6C0 /* AlamofireNetworkClient.swift */,
 				3BAF2D852EE66D720054E6C0 /* NetworkError.swift */,
 				3BAF2D872EE66DAF0054E6C0 /* NetworkLogger.swift */,
 			);
@@ -388,6 +398,7 @@
 			isa = PBXGroup;
 			children = (
 				3BAF2D8C2EE6701D0054E6C0 /* NetworkClientTests.swift */,
+				3BAF2D9B2EE67DC20054E6C0 /* AlamofireNetworkClientTests.swift */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -410,6 +421,7 @@
 			name = ImageSearch;
 			packageProductDependencies = (
 				3BAF2D7B2EE660650054E6C0 /* Kingfisher */,
+				3BAF2D932EE675EB0054E6C0 /* Alamofire */,
 			);
 			productName = ImageSearch;
 			productReference = 3BAF2CE92EE4361D0054E6C0 /* ImageSearch.app */;
@@ -489,6 +501,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				3BAF2D792EE65EE80054E6C0 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				3BAF2D922EE675EB0054E6C0 /* XCRemoteSwiftPackageReference "Alamofire" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3BAF2CEA2EE4361D0054E6C0 /* Products */;
@@ -561,7 +574,9 @@
 				3BAF2D802EE668F00054E6C0 /* AppDIContainer.swift in Sources */,
 				3BAF2D372EE5198C0054E6C0 /* NetworkClient.swift in Sources */,
 				3BAF2D912EE673450054E6C0 /* SearchResponseDTO.swift in Sources */,
+				3BAF2D9A2EE67BC10054E6C0 /* AlamofireNetworkClient.swift in Sources */,
 				3BAF2D842EE66D620054E6C0 /* APIRequest.swift in Sources */,
+				3BAF2D962EE677DC0054E6C0 /* KakaoAPIKeyAdapter.swift in Sources */,
 				3BAF2D3D2EE524810054E6C0 /* SearchImageRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -577,6 +592,7 @@
 				3BAF2D632EE539270054E6C0 /* LoadBookmarksUseCaseTests.swift in Sources */,
 				3BAF2D8D2EE670220054E6C0 /* NetworkClientTests.swift in Sources */,
 				3BAF2D652EE5393D0054E6C0 /* ToggleBookmarkUseCaseTests.swift in Sources */,
+				3BAF2D9C2EE67DC80054E6C0 /* AlamofireNetworkClientTests.swift in Sources */,
 				3BAF2D8B2EE66EBA0054E6C0 /* MockNetwork.swift in Sources */,
 				3BAF2D6A2EE5574D0054E6C0 /* SearchViewModelTests.swift in Sources */,
 				3BAF2D5D2EE533CE0054E6C0 /* MockSearchImageRepository.swift in Sources */,
@@ -915,6 +931,14 @@
 				minimumVersion = 8.6.2;
 			};
 		};
+		3BAF2D922EE675EB0054E6C0 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -922,6 +946,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 3BAF2D792EE65EE80054E6C0 /* XCRemoteSwiftPackageReference "Kingfisher" */;
 			productName = Kingfisher;
+		};
+		3BAF2D932EE675EB0054E6C0 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3BAF2D922EE675EB0054E6C0 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

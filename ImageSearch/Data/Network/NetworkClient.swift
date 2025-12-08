@@ -12,6 +12,10 @@ public protocol NetworkClient {
     func requestData(_ endpoint: APIRequest) async throws -> Data
 }
 
+public protocol NetworkRequestAdapter: Sendable {
+    func adapt(_ request: URLRequest) -> URLRequest
+}
+
 public final class DefaultNetworkClient: NetworkClient {
     private let session: URLSession
     private let logger: NetworkLogger?
@@ -24,7 +28,10 @@ public final class DefaultNetworkClient: NetworkClient {
         self.logger = logger
     }
 
-    public func request<T: Decodable>(_ endpoint: APIRequest, decoder: JSONDecoder = JSONDecoder()) async throws -> T {
+    public func request<T: Decodable>(
+        _ endpoint: APIRequest,
+        decoder: JSONDecoder = JSONDecoder()
+    ) async throws -> T {
         let data = try await requestData(endpoint)
         do {
             return try decoder.decode(T.self, from: data)

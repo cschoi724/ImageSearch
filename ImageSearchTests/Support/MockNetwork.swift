@@ -9,36 +9,44 @@ import Foundation
 @testable import ImageSearch
 
 final class MockURLProtocol: URLProtocol {
+    static var receivedRequest: URLRequest?
     static var response: HTTPURLResponse?
     static var data: Data?
     static var error: Error?
 
-    override class func canInit(with request: URLRequest) -> Bool {
-        return true
-    }
-
-    override class func canonicalRequest(for request: URLRequest) -> URLRequest {
-        return request
-    }
+    override class func canInit(with request: URLRequest) -> Bool { true }
+    override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
 
     override func startLoading() {
-        if let error = MockURLProtocol.error {
+        MockURLProtocol.receivedRequest = request
+        
+        if let error = Self.error {
             client?.urlProtocol(self, didFailWithError: error)
             return
         }
-
-        if let response = MockURLProtocol.response {
+        
+        if let response = Self.response {
             client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
         }
-
-        if let data = MockURLProtocol.data {
+        
+        if let data = Self.data {
             client?.urlProtocol(self, didLoad: data)
         }
-
+        
         client?.urlProtocolDidFinishLoading(self)
     }
 
     override func stopLoading() {
+    }
+}
+
+struct MockAdapter: NetworkRequestAdapter {
+    let key: String
+
+    func adapt(_ request: URLRequest) -> URLRequest {
+        var request = request
+        request.addValue(key, forHTTPHeaderField: "Authorization")
+        return request
     }
 }
 
@@ -54,3 +62,4 @@ struct DummyEndpoint: APIRequest {
 struct StubResponse: Decodable, Equatable {
     let value: String
 }
+
